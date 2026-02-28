@@ -1,0 +1,16 @@
+torch>=2.1.0
+torchvision>=0.16.0
+open_clip_torch>=2.23.0
+opencv-python>=4.8.0
+pillow>=10.0.0
+numpy>=1.24.0
+tqdm>=4.65.0
+
+# Optional (only if using SAM)
+git+https://github.com/facebookresearch/segment-anything.git
+
+# Optional (only if using SD inpainting)
+diffusers>=0.25.0
+transformers>=4.35.0
+accelerate>=0.25.0
+safetensors>=0.4.0
